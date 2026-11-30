@@ -102,13 +102,13 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Contactos de Roxy para llamar por voz (mantén presionado Teléfono). Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono, llamadas y acceso a notificaciones para leer la canción.",
-      "changelog": "• Contactos de Roxy: mantén presionado Teléfono para guardar nombres y números\n• Con Roxy emparejada podrás decir «llama a mamá» (falta activarlo en el servidor)\n• Si la radio no marca sola, deja el número listo en el teléfono\n• Avisos de velocidad a 80 y 100 km/h con la personalidad de Roxy\n• Recalcula la ruta si te sales del camino",
-      "versionCode": 32,
-      "versionName": "1.0.32",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.32.apk",
-      "sha256": "9f545e634c5a9b1ed5d6a8f3f2cb769cf09204507f7775571b06e42b8f8d88bb",
-      "size": 1330939,
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Contactos de Roxy para llamar por voz (mantén presionado Teléfono) y lugares importantes que guardas con la voz (mantén presionado Abrir mapa). Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono, llamadas y acceso a notificaciones para leer la canción.",
+      "changelog": "• Lugares de Roxy: guarda tu ubicación actual con nombre (mantén presionado Abrir mapa → Guardar aquí) y ve a ellos con un toque\n• Con Roxy emparejada: «guárdame esta ubicación como…» y «llévame a…» (falta activarlo en el servidor)\n• Contactos de Roxy para llamar por voz\n• Avisos de velocidad con la personalidad de Roxy y recálculo de ruta",
+      "versionCode": 33,
+      "versionName": "1.0.33",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.33.apk",
+      "sha256": "634e67664607cc0ce8812e0ff5c09c6929d6931c11fbb2052ab37a1ed1205f78",
+      "size": 1335035,
       "updated": "30 nov 2026"
     }
   ]
