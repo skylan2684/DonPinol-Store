@@ -102,13 +102,13 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
-      "changelog": "• A partir de 80 km/h Roxy te dice la velocidad para que la mantengas estable\n• A los 100 km/h, el chiste del «modo turbo» para que entres en razón\n• Si te sales de la ruta, la app la recalcula sola\n• Ruta por calles a Casa o Trabajo dibujada en el mismo mapa",
-      "versionCode": 31,
-      "versionName": "1.0.31",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.31.apk",
-      "sha256": "306139901b599eedfd5dade80189b012c30514281831922452a453fa5e767a55",
-      "size": 1322747,
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Contactos de Roxy para llamar por voz (mantén presionado Teléfono). Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono, llamadas y acceso a notificaciones para leer la canción.",
+      "changelog": "• Contactos de Roxy: mantén presionado Teléfono para guardar nombres y números\n• Con Roxy emparejada podrás decir «llama a mamá» (falta activarlo en el servidor)\n• Si la radio no marca sola, deja el número listo en el teléfono\n• Avisos de velocidad a 80 y 100 km/h con la personalidad de Roxy\n• Recalcula la ruta si te sales del camino",
+      "versionCode": 32,
+      "versionName": "1.0.32",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.32.apk",
+      "sha256": "9f545e634c5a9b1ed5d6a8f3f2cb769cf09204507f7775571b06e42b8f8d88bb",
+      "size": 1330939,
       "updated": "30 nov 2026"
     }
   ]
