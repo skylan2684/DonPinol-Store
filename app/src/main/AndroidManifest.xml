@@ -7,6 +7,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Botón «Desinstalar» de la ficha de cada app -->
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <!-- Guardar la descarga en «Descargas» solo en Android 9 o anterior (radios de carro). En Android 10+ no se usa. -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
 
     <!-- Solo vemos las apps del catálogo (no todas las del teléfono).
          Al agregar una app nueva a catalog.json hay que listarla aquí también. -->
