@@ -102,12 +102,12 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te avisa al pasar de 100 km/h y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
-      "changelog": "• Si te sales de la ruta, la app la recalcula sola desde donde estás\n• Ruta por calles a Casa o Trabajo dibujada en el mismo mapa, sin abrir otra app\n• Al guardar Casa o Trabajo puedes usar «Mi ubicación aquí»\n• Roxy se empareja con un código de un solo uso; la app no lleva ninguna clave",
-      "versionCode": 30,
-      "versionName": "1.0.30",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.30.apk",
-      "sha256": "0ba07085b206680092d226fea1918dc43e45533647f020f8e7999024f6410a79",
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
+      "changelog": "• A partir de 80 km/h Roxy te dice la velocidad para que la mantengas estable\n• A los 100 km/h, el chiste del «modo turbo» para que entres en razón\n• Si te sales de la ruta, la app la recalcula sola\n• Ruta por calles a Casa o Trabajo dibujada en el mismo mapa",
+      "versionCode": 31,
+      "versionName": "1.0.31",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.31.apk",
+      "sha256": "306139901b599eedfd5dade80189b012c30514281831922452a453fa5e767a55",
       "size": 1322747,
       "updated": "30 nov 2026"
     }
