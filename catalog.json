@@ -102,13 +102,13 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima y te avisa al pasar de 100 km/h. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
-      "changelog": "• Roxy se empareja con un código de un solo uso; la app no lleva ninguna clave\n• Mensajes claros cuando Roxy no tiene conexión o respuestas disponibles\n• Incluye el diseño nuevo, el mapa con centrar y brillo, y el saludo completo de Roxy",
-      "versionCode": 28,
-      "versionName": "1.0.28",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.28.apk",
-      "sha256": "fcd782a56cb3825969a3d16db188b2764cd9ca2cfe0582bf6f10d3766f413d69",
-      "size": 1310459,
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te avisa al pasar de 100 km/h y dibuja en el mapa el camino a Casa o Trabajo. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
+      "changelog": "• Ruta por calles a Casa o Trabajo dibujada en el mismo mapa, sin abrir otra app\n• Al guardar Casa o Trabajo puedes usar «Mi ubicación aquí» (más seguro que escribir la dirección)\n• Aviso con distancia y tiempo; tócalo para quitar la ruta; se quita sola al llegar\n• Roxy se empareja con un código de un solo uso; la app no lleva ninguna clave",
+      "versionCode": 29,
+      "versionName": "1.0.29",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.29.apk",
+      "sha256": "1428aac44b7b1e6cb3f49202516ca7bc5deb2ff95cc9084c49ef5ccb44f4425c",
+      "size": 1318651,
       "updated": "30 nov 2026"
     }
   ]
