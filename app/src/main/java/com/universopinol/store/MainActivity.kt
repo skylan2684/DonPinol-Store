@@ -2,6 +2,7 @@ package com.universopinol.store
 
 import android.Manifest
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -43,11 +44,16 @@ class MainActivity : ComponentActivity() {
     private val vm: StoreViewModel by viewModels()
     private val prefs by lazy { getSharedPreferences("tienda", MODE_PRIVATE) }
     private val askNotifications = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
+    private val askStorage = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         UpdateWorker.schedule(this)
         if (Build.VERSION.SDK_INT >= 33 && savedInstanceState == null) askNotifications.launch(Manifest.permission.POST_NOTIFICATIONS)
+        // Android 9 o anterior (radios de carro): hace falta este permiso para guardar la descarga en «Descargas».
+        if (Build.VERSION.SDK_INT < 29 && savedInstanceState == null &&
+            checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED
+        ) askStorage.launch(Manifest.permission.WRITE_EXTERNAL_STORAGE)
         setContent {
             var mode by remember { mutableStateOf(ThemeMode.values().getOrElse(prefs.getInt("tema", 0)) { ThemeMode.AUTO }) }
             StoreTheme(mode) {
