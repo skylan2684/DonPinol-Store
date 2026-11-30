@@ -102,13 +102,13 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima y te avisa al pasar de 100 km/h; su conversación con IA todavía no está activa. Solo muestra datos reales que la radio puede dar. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
-      "changelog": "• Diseño nuevo: tarjetas redondeadas grafito y turquesa\n• Mapa real que te sigue; botón para centrar y brillo del mapa ajustable\n• Roxy con su retrato: saludo con hora y clima, y aviso al pasar de 100 km/h\n• El texto de Roxy se ajusta para leerse completo\n• Velocímetro y datos del viaje renovados",
-      "versionCode": 25,
-      "versionName": "1.0.25",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.25.apk",
-      "sha256": "eb90b8b8d787a14a1e378b3cbee247347c133b54ae766f683f5df13f43171707",
-      "size": 1306363,
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima y te avisa al pasar de 100 km/h. Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono y acceso a notificaciones para leer la canción.",
+      "changelog": "• Roxy se empareja con un código de un solo uso; la app no lleva ninguna clave\n• Mensajes claros cuando Roxy no tiene conexión o respuestas disponibles\n• Incluye el diseño nuevo, el mapa con centrar y brillo, y el saludo completo de Roxy",
+      "versionCode": 28,
+      "versionName": "1.0.28",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.28.apk",
+      "sha256": "fcd782a56cb3825969a3d16db188b2764cd9ca2cfe0582bf6f10d3766f413d69",
+      "size": 1310459,
       "updated": "30 nov 2026"
     }
   ]
