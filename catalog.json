@@ -9,12 +9,12 @@
       "color": "#34D399",
       "icon": "icons/lecolite.png",
       "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Historial: marca con un check varias jornadas y bórralas juntas\n• Antes de borrar muestra cuántas son y cuántas horas suman\n• La jornada en curso no se puede marcar",
-      "versionCode": 41,
-      "versionName": "1.0.41",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.41.apk",
-      "sha256": "b4d922d89fef3b8dacc2b951db2c88fb11164c0fc61e788940d1f1ed8564d9d3",
-      "size": 12184122,
+      "changelog": "• Cada camioneta (placa) tiene su propio ciclo de 100 h y su propio mantenimiento\n• El aviso al compañero ahora dice la placa (los dos deben actualizar)\n• El informe muestra el ciclo de la camioneta de la jornada",
+      "versionCode": 44,
+      "versionName": "1.0.44",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.44.apk",
+      "sha256": "6ed806fcea6f5fd3a970e76a3149e0364f3b3f152022d778890661f6d157257a",
+      "size": 12200506,
       "updated": "5 dic 2026"
     },
     {
