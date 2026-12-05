@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-04",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -9,13 +9,13 @@
       "color": "#34D399",
       "icon": "icons/lecolite.png",
       "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Corregido: al reanudar tras una pausa, el mapa ya no dibuja una raya larga hasta el punto anterior\n• El recorrido GPS ya no suma kilómetros de más por la pausa\n• Si el GPS se corta, el trazo se separa en vez de unirse con una raya",
-      "versionCode": 22,
-      "versionName": "1.0.22",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.22.apk",
-      "sha256": "e92b02903baab95e0657b52f57738778bd3005d0cea084506052e46f69697924",
+      "changelog": "• Corregir la placa desde Ajustes (también en las jornadas guardadas)\n• Corregir una jornada: turno, placa, kilometraje y hora de cada tramo",
+      "versionCode": 38,
+      "versionName": "1.0.38",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.38.apk",
+      "sha256": "8b89490d5fdbc41753258cbd44a0b738843ca3cb03184a01d147cf7e9c7b8fcf",
       "size": 12184122,
-      "updated": "30 nov 2026"
+      "updated": "4 dic 2026"
     },
     {
       "id": "com.donpinol.stockqr",
