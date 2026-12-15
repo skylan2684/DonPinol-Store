@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-15",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -9,13 +9,13 @@
       "color": "#34D399",
       "icon": "icons/lecolite.png",
       "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Pestaña nueva «Calculadora»: suma horas y minutos (varios tramos o un total ya sumado) para agregarlas al historial si tu compañero no manda sus datos\n• Se borra desde el Historial si luego llega el informe real",
-      "versionCode": 47,
-      "versionName": "1.0.47",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.47.apk",
-      "sha256": "b0809e3a6a9da2bb92a81469dae5aa6df49b60e5a052fbddfb624c7763defe1d",
-      "size": 12216890,
-      "updated": "11 dic 2026"
+      "changelog": "• CalcuBarrio dentro de la Calculadora: marcás los barrios del cronograma, ponés los litros y te da el gasto por manzana (verde de 600 a 650 ml)\n• Barrios del cronograma del 15 y 16 de diciembre (Perla) ya cargados\n• Calculadora: km inicial y final, y el kilometraje se completa solo con las jornadas de antes y después\n• Se puede corregir el km de cualquier jornada del compañero",
+      "versionCode": 55,
+      "versionName": "1.0.55",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.55.apk",
+      "sha256": "cbe3db3781787d0a5d92e790035fa644f0268fbdbdf2bf1dd44c910eaf79cf5b",
+      "size": 12249658,
+      "updated": "15 dic 2026"
     },
     {
       "id": "com.donpinol.stockqr",
