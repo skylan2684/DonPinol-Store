@@ -118,13 +118,13 @@
       "category": "Herramientas",
       "color": "#7C4DFF",
       "icon": "icons/callme.png",
-      "description": "Como la app de Teléfono, pero con tus asistentes: Iris, Sol, Vela, Gemini y Valeria. Cuando alguno necesita hablarte, tu teléfono timbra con la llamada en pantalla completa, también bloqueado. Al contestar te saluda con su propia voz y conversan. Tiene Recientes, Contactos y chat. Las voces son de Gemini (Zephyr por defecto, y eliges una para cada uno), gratis con tu clave de Google AI Studio, que se guarda solo en tu teléfono; sin clave usa la voz de Android. Pide permiso de micrófono, avisos y mostrar sobre otras apps.",
-      "changelog": "• Timbre propio de Call Me, distinto al de tus llamadas y al de WhatsApp\n• En el engranaje eliges otro timbre (propio o del teléfono) y uno por asistente\n• Se ve como la app de Teléfono y te saludan con voces de Gemini al contestar",
-      "versionCode": 17,
-      "versionName": "1.0.17",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.17.apk",
-      "sha256": "9896784bc5825b6b353e641f84aaac7c841b408c6a905908d0a0be50e7ae952f",
-      "size": 1522432,
+      "description": "Como la app de Teléfono, pero con tus asistentes: Iris, Sol, Vela, Gemini y Valeria. Cuando alguno necesita hablarte, tu teléfono timbra con la llamada en pantalla completa, también bloqueado. Al contestar te saluda con su propia voz y conversan. Tiene Recientes, Contactos y chat. Las voces son de Gemini (Zephyr por defecto, y eliges una para cada uno), gratis con tu clave de Google AI Studio, que se guarda solo en tu teléfono; sin clave usa la voz de Android. En la llamada te buscan datos en internet, ponen alarmas y temporizadores, abren apps, llaman o mandan SMS y WhatsApp a tus contactos (tú ves el mensaje y confirmas antes) y le dejan pedidos a Iris. Pide permiso de micrófono, avisos y mostrar sobre otras apps; contactos, llamadas y SMS solo cuando los usas.",
+      "changelog": "• Voz más natural: ya no suena grave ni robótica por el altavoz\n• Conversa como una amiga, busca en internet y conoce tus proyectos\n• Herramientas: alarmas, temporizadores, abrir apps, llamar y mandar SMS o WhatsApp (confirmas antes) y dejarle pedidos a Iris",
+      "versionCode": 18,
+      "versionName": "1.0.18",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.18.apk",
+      "sha256": "c77b91041e77953256935efb2ea7d850e5c4284613c85054c0f8e6cb059ba9a8",
+      "size": 1539736,
       "updated": "16 dic 2026"
     }
   ]
