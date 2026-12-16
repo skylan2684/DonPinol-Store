@@ -119,12 +119,12 @@
       "color": "#7C4DFF",
       "icon": "icons/callme.png",
       "description": "Como la app de Teléfono, pero con tus asistentes: Iris, Sol, Vela, Gemini y Valeria. Cuando alguno necesita hablarte, tu teléfono timbra con la llamada en pantalla completa, también bloqueado. Al contestar te saluda con su propia voz y conversan. Tiene Recientes, Contactos y chat. Las voces son de Gemini (Zephyr por defecto, y eliges una para cada uno), gratis con tu clave de Google AI Studio, que se guarda solo en tu teléfono; sin clave usa la voz de Android. En la llamada te buscan datos en internet, ponen alarmas y temporizadores, abren apps, llaman o mandan SMS y WhatsApp a tus contactos (tú ves el mensaje y confirmas antes) y le dejan pedidos a Iris. Pide permiso de micrófono, avisos y mostrar sobre otras apps; contactos, llamadas y SMS solo cuando los usas.",
-      "changelog": "• Voz más natural: ya no suena grave ni robótica por el altavoz\n• Conversa como una amiga, busca en internet y conoce tus proyectos\n• Herramientas: alarmas, temporizadores, abrir apps, llamar y mandar SMS o WhatsApp (confirmas antes) y dejarle pedidos a Iris",
-      "versionCode": 18,
-      "versionName": "1.0.18",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.18.apk",
-      "sha256": "c77b91041e77953256935efb2ea7d850e5c4284613c85054c0f8e6cb059ba9a8",
-      "size": 1539736,
+      "changelog": "• Si la voz de Gemini no sale, la llamada dice el motivo exacto (por ejemplo, que falta tu clave)\n• Botón «Probar voz de Gemini» en el engranaje\n• Voz natural, conversación de amiga con internet y herramientas: alarmas, abrir apps, llamar y mensajes con tu confirmación",
+      "versionCode": 19,
+      "versionName": "1.0.19",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.19.apk",
+      "sha256": "24d0ad5a860fef15ed9d806effb75dd937e6eef29447e0f5cbc9b5a279e4b639",
+      "size": 1540736,
       "updated": "16 dic 2026"
     }
   ]
