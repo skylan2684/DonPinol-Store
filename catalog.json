@@ -9,12 +9,12 @@
       "color": "#34D399",
       "icon": "icons/lecolite.png",
       "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Mapa: las flechas del recorrido se ven más claras (blancas con borde oscuro)\n• Tu posición ahora es una flecha azul que apunta hacia donde va la camioneta, como en Waze\n• Todo lo demás igual: CalcuBarrio, km y horas",
-      "versionCode": 60,
-      "versionName": "1.0.60",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.60.apk",
-      "sha256": "8a0a9d82f5627b7cf96ee39551cb3de1ec80d334644f8e8549df3b9b74ec9047",
-      "size": 12249658,
+      "changelog": "• Pestaña nueva «Viento»: viento sostenido, ráfagas, dirección y temperatura en tu punto GPS\n• Aviso en colores: verde, cuidado o alerta según el umbral LECO de 10 km/h (lo podés cambiar)\n• Próximas horas y la medición real de la estación de aeropuerto más cercana para comparar\n• Se actualiza sola cada 5 minutos con la pantalla abierta (necesita internet)",
+      "versionCode": 64,
+      "versionName": "1.0.64",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.64.apk",
+      "sha256": "48c28b7b1d0ee7b5668a4f218f0b76f17a08ea03fb93f113cee50555724d4ed3",
+      "size": 12266042,
       "updated": "16 dic 2026"
     },
     {
