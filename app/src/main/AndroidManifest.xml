@@ -19,6 +19,8 @@
         <package android:name="com.donpinol.lecomathgame" />
         <package android:name="com.donpinol.mandodoctor" />
         <package android:name="com.donpinol.mishoras" />
+        <package android:name="com.donpinol.car" />
+        <package android:name="com.donpinol.irisllamadas" />
     </queries>
 
     <application
