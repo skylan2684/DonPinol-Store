@@ -119,12 +119,12 @@
       "color": "#7C4DFF",
       "icon": "icons/callme.png",
       "description": "Como la app de Teléfono, pero con tus asistentes: Iris, Sol, Vela, Gemini y Valeria. Cuando alguno necesita hablarte, tu teléfono timbra con la llamada en pantalla completa, también bloqueado. Al contestar te saluda con su propia voz y conversan. Tiene Recientes, Contactos y chat. Las voces son de Gemini (Zephyr por defecto, y eliges una para cada uno), gratis con tu clave de Google AI Studio, que se guarda solo en tu teléfono; sin clave usa la voz de Android. Pide permiso de micrófono, avisos y mostrar sobre otras apps.",
-      "changelog": "• Se ve como la app de Teléfono: Recientes, Contactos y el engranaje con la configuración\n• La llamada timbra en pantalla completa y te saluda con su voz al contestar\n• Voces de Gemini elegibles para cada asistente, con Zephyr por defecto\n• Girar el teléfono ya no corta la llamada",
-      "versionCode": 16,
-      "versionName": "1.0.16",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.16.apk",
-      "sha256": "3e1407021594d4fee22a515298a439eef6bbdd63a7524663f9543f3723465f2e",
-      "size": 1098892,
+      "changelog": "• Timbre propio de Call Me, distinto al de tus llamadas y al de WhatsApp\n• En el engranaje eliges otro timbre (propio o del teléfono) y uno por asistente\n• Se ve como la app de Teléfono y te saludan con voces de Gemini al contestar",
+      "versionCode": 17,
+      "versionName": "1.0.17",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.17.apk",
+      "sha256": "9896784bc5825b6b353e641f84aaac7c841b408c6a905908d0a0be50e7ae952f",
+      "size": 1522432,
       "updated": "16 dic 2026"
     }
   ]
