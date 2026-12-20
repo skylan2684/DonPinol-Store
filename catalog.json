@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-20",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -126,6 +126,22 @@
       "sha256": "a8ce6ba438f792a2dee1631f0c2f98bd7799a1d28434d2209affda87b5d56976",
       "size": 1540820,
       "updated": "17 dic 2026"
+    },
+    {
+      "id": "com.soren18.app.debug",
+      "name": "Soren+18",
+      "tagline": "Historias y roleplay con personajes adultos (solo +18)",
+      "category": "Entretenimiento +18",
+      "color": "#C81D4E",
+      "icon": "icons/soren18.png",
+      "description": "Solo para mayores de 18 años. Conversa y crea historias de roleplay con personajes adultos originales, uno a uno o en grupo, donde cada personaje responde a su manera y recuerda lo vivido. Puedes crear y editar tus propios personajes (siempre adultos), tener hasta 3 perfiles tuyos, importar tarjetas de personaje .json o .png y guardar momentos en un álbum. Usa la IA que elijas con tu propia clave (Groq, OpenRouter u otra), que se guarda cifrada solo en tu teléfono. Los chats se guardan cifrados y puedes bloquear la app con huella o PIN.",
+      "changelog": "• Primera versión en tu tienda (compilación de pruebas 0.1.10 del 12 nov 2026)",
+      "versionCode": 10,
+      "versionName": "0.1.10",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/Soren18-0.1.10.apk",
+      "sha256": "1be396f466854b9fe81b7ef8ae83725e1823aa67629b64a1be209016328e9c2d",
+      "size": 46108797,
+      "updated": "12 nov 2026"
     }
   ]
 }
