@@ -9,13 +9,13 @@
       "color": "#34D399",
       "icon": "icons/lecolite.png",
       "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Valeria puede iniciar, activar, pausar y terminar la jornada por vos (solo la app Valeria firmada por vos)\n• En Inicio ves «Lo que hizo Valeria» y te llega un aviso cada vez\n• Lo podés apagar en Ajustes → Valeria\n• Sigue lo de la 1.0.66: horas por número de serie del equipo LECO",
-      "versionCode": 68,
-      "versionName": "1.0.68",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.68.apk",
-      "sha256": "9803fc26679e61f157d9db6f9c4322f1e932d465e67eea13e6302865f30ba73a",
+      "changelog": "• El mantenimiento de 100 h va solo por equipo LECO, nunca por camioneta\n• No se puede iniciar sin el número de serie del equipo\n• Las jornadas viejas sin número no cuentan para ningún mantenimiento hasta que les pongas su equipo («Pasar todas a un equipo» o desde el Historial)\n• Los avisos viejos de mantenimiento por camioneta ya no se aplican",
+      "versionCode": 72,
+      "versionName": "1.0.72",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.72.apk",
+      "sha256": "6cba47c0547836e125a40f6d8393103be3806e6cf06f10bb8ee62565215017e6",
       "size": 12315310,
-      "updated": "17 dic 2026"
+      "updated": "21 dic 2026"
     },
     {
       "id": "com.donpinol.stockqr",
