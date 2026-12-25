@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-25",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -119,13 +119,13 @@
       "color": "#7C4DFF",
       "icon": "icons/callme.png",
       "description": "Como la app de Teléfono, pero con tus asistentes: Iris, Sol, Vela, Gemini y Valeria. Cuando alguno necesita hablarte, tu teléfono timbra con la llamada en pantalla completa, también bloqueado. Al contestar te saluda con su propia voz y conversan. Tiene Recientes, Contactos y chat. Las voces son de Gemini (Zephyr por defecto, y eliges una para cada uno), gratis con tu clave de Google AI Studio, que se guarda solo en tu teléfono; sin clave usa la voz de Android. En la llamada te buscan datos en internet, ponen alarmas y temporizadores, abren apps, llaman o mandan SMS y WhatsApp a tus contactos (tú ves el mensaje y confirmas antes) y le dejan pedidos a Iris. Pide permiso de micrófono, avisos y mostrar sobre otras apps; contactos, llamadas y SMS solo cuando los usas.",
-      "changelog": "• Acepta las claves nuevas de Google AI Studio que empiezan con «AQ.» y las prueba al guardarlas\n• Si la voz de Gemini no sale, la llamada dice el motivo exacto (por ejemplo, que falta tu clave)\n• Botón «Probar voz de Gemini» en el engranaje\n• Voz natural, conversación de amiga con internet y herramientas: alarmas, abrir apps, llamar y mensajes con tu confirmación",
-      "versionCode": 20,
-      "versionName": "1.0.20",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.20.apk",
-      "sha256": "a8ce6ba438f792a2dee1631f0c2f98bd7799a1d28434d2209affda87b5d56976",
-      "size": 1540820,
-      "updated": "17 dic 2026"
+      "changelog": "• Iris ahora sale con su foto en Contactos, Recientes, el chat, la llamada entrante y la conversación",
+      "versionCode": 21,
+      "versionName": "1.0.21",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/CallMe-1.0.21.apk",
+      "sha256": "a292d07f6947bef5641dede48c3c1b6e6a42ea133948675f4d798b80d2589d02",
+      "size": 1580792,
+      "updated": "25 dic 2026"
     },
     {
       "id": "com.soren18.app.debug",
