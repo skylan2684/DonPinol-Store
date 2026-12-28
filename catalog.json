@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -8,14 +8,14 @@
       "category": "Trabajo",
       "color": "#34D399",
       "icon": "icons/lecolite.png",
-      "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet y los datos quedan solo en tu teléfono.",
-      "changelog": "• Todos los botones del mismo tamaño: Jornada 1 · noche y Jornada 2 · mañana ya miden igual\n• Lo mismo en camioneta, equipo, fechas del Historial, Pausa y Finalizar, Enviar parcial y QR, Exportar e Importar, y la Calculadora\n• Al seleccionar jornadas en el Historial, Cancelar, Equipo y Borrar quedan parejos debajo del conteo",
-      "versionCode": 73,
-      "versionName": "1.0.73",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.73.apk",
-      "sha256": "45e15973c38f608beb4c86378042cedc8fa53aa4d564ed93bb7a7eed3cf47172",
-      "size": 12315310,
-      "updated": "21 dic 2026"
+      "description": "Lleva tus jornadas de fumigación sin cuaderno: inicio, activar LECO, pausas y fin, con contadores en vivo. Arma el informe para WhatsApp, suma las horas de tu compañero sin duplicados y avisa cuando se acerca el mantenimiento de las 100 h. Funciona sin internet, y si quieres sincroniza solas tus jornadas entre tus teléfonos.",
+      "changelog": "• Nuevo: Sincronizar mis teléfonos. Tus jornadas pasan solas de un teléfono al otro (Ajustes → Sincronizar, se empareja con un QR)\n• Sin internet todo se guarda en el teléfono y se sube cuando vuelve la señal\n• Correcciones y borrados también pasan al otro teléfono, sin duplicar\n• Una jornada en curso se maneja en el teléfono donde empezó; el otro la muestra en Inicio",
+      "versionCode": 74,
+      "versionName": "1.0.74",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/LecoLite-1.0.74.apk",
+      "sha256": "d39c9348f1f464786fb39a86b8c6c835810cbb4d368d968e5a6d6423d78a7c96",
+      "size": 12331694,
+      "updated": "28 dic 2026"
     },
     {
       "id": "com.donpinol.stockqr",
