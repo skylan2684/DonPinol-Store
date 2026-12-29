@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "apps": [
     {
       "id": "com.lecolite.app",
@@ -102,14 +102,14 @@
       "category": "Herramientas",
       "color": "#00E5FF",
       "icon": "icons/doncar.png",
-      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (con botón para centrar y brillo ajustable), control de la música que suena y accesos directos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Incluye a Roxy: te saluda con la hora y el clima, te dice la velocidad a partir de 80 km/h para mantenerla estable y te hace entrar en razón a los 100 y dibuja en el mapa el camino a Casa o Trabajo y lo recalcula si te sales. Contactos de Roxy para llamar por voz (mantén presionado Teléfono) y lugares importantes que guardas con la voz (mantén presionado Abrir mapa). Para conversar con Roxy hay que emparejarla con un código. Pide permiso de ubicación, micrófono, llamadas y acceso a notificaciones para leer la canción.",
-      "changelog": "• Roxy más amiga, con voz más fuerte y búsqueda en internet (modo normal)\n• Voz en vivo de prueba con toque largo en el micrófono (sin internet)\n• Casa y Trabajo en el mapa propio, con maniobras y hora de llegada\n• Flecha y mapa orientados según tu rumbo\n• DonPinol Car se pone al frente al encender la radio",
-      "versionCode": 36,
-      "versionName": "1.0.36",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.36.apk",
-      "sha256": "a9d0faa9c97231181ddb584a3b7f4253f7ad6fa8db6733f6fc95040e79e0e23b",
-      "size": 1765290,
-      "updated": "13 dic 2026"
+      "description": "Launcher propio para la radio del carro: velocidad, rumbo y recorrido por GPS, mapa real que te sigue (toca el mapa para verlo en pantalla completa), rutas a Casa y Trabajo con voz, control de la música y accesos a Mapas, Música, Radio, Teléfono, Apps y Ajustes. Trae el panel de Valeria (necesita la app Valeria instalada en la radio): hablar, videollamada solo con el carro parado y rutas que le pidas. Funciona sin internet; solo el clima, zonas nuevas del mapa y Valeria lo usan.",
+      "changelog": "• IMPORTANTE: firmada con llave nueva. Desinstalá la 1.0.36 antes de instalar esta y volvé a poner Casa, Trabajo y tus lugares\n• Valeria en lugar de Roxy\n• Sale sola al encender, sin el launcher de fábrica (elegí DonPinol Car y «Siempre»)\n• Arranca sin esperar datos ni WiFi\n• Hora correcta con el GPS aunque no haya datos\n• Saludo al encender al estilo de Valeria\n• Barra de arriba de la radio oculta: aparece al deslizar desde arriba\n• Toca el mapa para verlo en pantalla completa",
+      "versionCode": 48,
+      "versionName": "1.0.48",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/main/apks/DonPinolCar-1.0.48.apk",
+      "sha256": "dfeadd50d7559437bc542338d9bc011cb111de2f3a9b3bdcd1b899942db753b8",
+      "size": 1241051,
+      "updated": "29 dic 2026"
     },
     {
       "id": "com.donpinol.irisllamadas",
