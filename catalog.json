@@ -142,6 +142,22 @@
       "sha256": "1be396f466854b9fe81b7ef8ae83725e1823aa67629b64a1be209016328e9c2d",
       "size": 46108797,
       "updated": "12 nov 2026"
+    },
+    {
+      "id": "com.donpinol.valeriapantalla",
+      "name": "Valeria",
+      "tagline": "La misma Valeria del A53, en la radio del carro",
+      "category": "Herramientas",
+      "color": "#F472B6",
+      "icon": "",
+      "description": "Temporal: solo para instalar Valeria en la radio del carro. Se quita de la tienda apenas quede instalada.",
+      "changelog": "• Una sola Valeria: la misma conversación y memoria en el A53 y en la radio\n• El A53 le pasa a la radio las claves del cerebro, cifradas\n• Voz argentina también en la radio (32 bits)",
+      "versionCode": 77,
+      "versionName": "1.0.77",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/valeria-temporal/Valeria-1.0.77.apk",
+      "sha256": "5e50be291fc0e231d044f7cbc3364cbcec288b3ad2ad3a0d35a06f95e7194ee8",
+      "size": 3509022,
+      "updated": "29 dic 2026"
     }
   ]
 }
