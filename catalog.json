@@ -151,12 +151,12 @@
       "color": "#F472B6",
       "icon": "",
       "description": "Temporal: solo para instalar Valeria en la radio del carro. Se quita de la tienda apenas quede instalada.",
-      "changelog": "• Botón de ondas con el cuadro vacío: hablás con Valeria de corrido, manos libres\n• Las claves que agregues, cambies o quites en el A53 pasan solas a la radio, cifradas\n• Gemini con los modelos que Google tiene hoy y avisos claros si algo falla\n• Una sola Valeria: la misma conversación y memoria en el A53 y en la radio",
-      "versionCode": 79,
-      "versionName": "1.0.79",
-      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/valeria-temporal/Valeria-1.0.79.apk",
-      "sha256": "172b1f0b41cecea5f2c21e73023092c38f946fd8d448cea2e60930e9cf27fb87",
-      "size": 3511738,
+      "changelog": "• En la charla de corrido solo te contesta si le decís «Vale» o «Valeria»\n• Botón de ondas con el cuadro vacío: hablás con Valeria de corrido, manos libres\n• Las claves que agregues, cambies o quites en el A53 pasan solas a la radio, cifradas\n• Gemini con los modelos que Google tiene hoy",
+      "versionCode": 80,
+      "versionName": "1.0.80",
+      "apkUrl": "https://raw.githubusercontent.com/skylan2684/DonPinol-Store/valeria-temporal/Valeria-1.0.80.apk",
+      "sha256": "f099f8e4b253f13b4dd2672d55b50c07fda446b6dfb14790600da4f894e19a52",
+      "size": 3513206,
       "updated": "29 dic 2026"
     }
   ]
